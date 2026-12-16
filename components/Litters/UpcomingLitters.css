@@ -32,6 +32,15 @@
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
 }
 
+.upcoming--litters--note {
+  margin: 0;
+  max-width: 500px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+  color: white;
+}
+
 .upcoming--litters--contact {
   text-decoration: none;
   font-size: 18px;

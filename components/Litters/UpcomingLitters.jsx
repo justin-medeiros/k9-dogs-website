@@ -15,6 +15,9 @@ function UpcomingLitters() {
             alt="Upcoming Litter Poster"
           />
         </div>
+        <p className="upcoming--litters--note">
+          Litter is reserved. We are expecting a new litter in the Spring.
+        </p>
         <div>
           <Link href="/contact" className="upcoming--litters--contact">
             Contact us to reserve your puppy now!

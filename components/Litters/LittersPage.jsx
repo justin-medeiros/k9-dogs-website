@@ -6,7 +6,7 @@ import PastLittersCard from "./items/PastLittersCard";
 import "./Litters.css";
 
 export default function LittersPage({ littersData }) {
-  const showUpcomingLitter = false;
+  const showUpcomingLitter = true;
   const pastLittersData = littersData.litters;
 
   const allPastLitters = pastLittersData.map((data, id) => {

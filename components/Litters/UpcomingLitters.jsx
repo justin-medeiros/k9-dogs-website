@@ -16,7 +16,7 @@ function UpcomingLitters() {
           />
         </div>
         <p className="upcoming--litters--note">
-          Litter is reserved. We are expecting a new litter in the Spring.
+          Litter is reserved. We are expecting a new litter in the Spring!
         </p>
         <div>
           <Link href="/contact" className="upcoming--litters--contact">

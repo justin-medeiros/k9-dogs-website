@@ -29,7 +29,8 @@ export default function LittersPage({ littersData }) {
         ) : (
           <div>
             <p className="litters--upcoming--subtitle">
-              No litters available.
+              There are no upcoming litters at the moment. Please follow us on
+              social media to stay up to date!
             </p>
             <div className="litters--upcoming--icons--container">
               <a

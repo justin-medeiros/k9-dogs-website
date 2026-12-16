@@ -6,7 +6,7 @@ import PastLittersCard from "./items/PastLittersCard";
 import "./Litters.css";
 
 export default function LittersPage({ littersData }) {
-  const showUpcomingLitter = true;
+  const showUpcomingLitter = false;
   const pastLittersData = littersData.litters;
 
   const allPastLitters = pastLittersData.map((data, id) => {
@@ -29,8 +29,7 @@ export default function LittersPage({ littersData }) {
         ) : (
           <div>
             <p className="litters--upcoming--subtitle">
-              There are no upcoming litters at the moment. Please follow us on
-              social media to stay up to date!
+              No litters available.
             </p>
             <div className="litters--upcoming--icons--container">
               <a
